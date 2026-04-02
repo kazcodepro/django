@@ -1,0 +1,54 @@
+* {
+    font-family: "Roboto";
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(238, 238, 238);
+    width: 600px;
+    height: 75px;
+    margin: 0;
+}
+
+.title > h1 {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(238, 238, 238);
+    width: 600px;
+    height: 325px;
+    margin: 0;
+    text-align: center;
+}
+
+body {
+    background-color: rgb(238, 238, 238);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;  
+    height: 100vh;           
+    margin: 0;               
+}
+
+li {
+    padding: 10px;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+span {
+    color: black;
+    text-align: center;
+    font-size: x-large;
+}
